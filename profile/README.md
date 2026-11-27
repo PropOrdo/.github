@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://propordo.com/assets/images/logo.svg" width="500" title="PropOrdo logo">
+  <img src="https://propordo.com/images/logo.svg" width="500" title="PropOrdo logo">
 </p>
 
 ## What is PropOrdo?
