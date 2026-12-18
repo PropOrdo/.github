@@ -20,7 +20,7 @@ Properties in Order.
 
 | Application | Monitor | Build |
 | ----------- | ----------- | ----------- |
-| PropOrdo UI | [![Better Stack Badge](https://uptime.betterstack.com/status-badges/v1/monitor/2cb5h.svg)](https://uptime.betterstack.com/?utm_source=status_badge) | ![workflow](https://github.com/propordo/propordo-ui/actions/workflows/main.yaml/badge.svg) |
+| PropOrdo UI | [![Better Stack Badge](https://uptime.betterstack.com/status-badges/v1/monitor/2cb5h.svg)](https://uptime.betterstack.com/?utm_source=status_badge) | ![workflow](https://github.com/propordo/propordo-landing/actions/workflows/main.yaml/badge.svg) |
 | PropOrdo Web | [![Better Stack Badge](https://uptime.betterstack.com/status-badges/v1/monitor/2cb5j.svg)](https://uptime.betterstack.com/?utm_source=status_badge) | ![workflow](https://github.com/propordo/propordo-web/actions/workflows/main.yaml/badge.svg) |
 | PropOrdo API | [![Better Stack Badge](https://uptime.betterstack.com/status-badges/v1/monitor/2cb5k.svg)](https://uptime.betterstack.com/?utm_source=status_badge) | ![workflow](https://github.com/propordo/propordo-api/actions/workflows/main.yaml/badge.svg) |
 
